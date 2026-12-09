@@ -71,6 +71,6 @@ I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemin
 
 *"Great things are built by those who refuse to stand still."*
 
-**Always learning. Always building. Always evolving.** ☕
+**Not there yet, but nowhere near where I started.**
 
 </div>
