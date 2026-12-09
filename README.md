@@ -1,12 +1,9 @@
 
-<!-- ================= HERO SECTION ================= -->
-
 <table>
 <tr>
 <td width="40%" align="center" valign="middle">
 <img src="./coffee_sip_transparent.gif" width="300" alt="Om enjoying coffee">
 </td>
-
 <td width="60%" valign="middle">
 
 # Hi, I'm Om Shankhpal 👋
@@ -19,8 +16,6 @@ My primary interests include **Java, Spring Boot, Microservices, Distributed Sys
 
 I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemini, and vector databases.
 
-<br>
-
 [LinkedIn](https://www.linkedin.com/in/om-shankhpal-089822320/) · [GitHub](https://github.com/om-shankhpal) · [Email](mailto:omshankhpal298@gmail.com)
 
 </td>
@@ -31,93 +26,51 @@ I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemin
 
 ## 🛠️ Tech Stack
 
-**Languages**
+### 💻 Languages
 
-Java · Python · JavaScript (ES6+) · SQL
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js" />
+</p>
 
-**Backend & Frameworks**
+### ⚙️ Backend & Frameworks
 
-Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · Node.js · Express.js
+<p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
+</p>
 
-**Microservices & Distributed Systems**
+### 🏗️ Microservices & Messaging
 
-Spring Cloud · Eureka · API Gateway · OpenFeign · Apache Kafka · Event-Driven Architecture · Transactional Outbox · Concurrency Control
+<p>
+<img src="https://skillicons.dev/icons?i=kafka" />
+</p>
 
-**Databases & Caching**
+Spring Cloud · Eureka · API Gateway · OpenFeign · Event-Driven Architecture · Transactional Outbox
 
-PostgreSQL · MySQL · MongoDB · Redis · Pinecone
+### 🗄️ Databases & Caching
 
-**AI & Generative AI**
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+</p>
 
-Spring AI · Gemini · Retrieval-Augmented Generation (RAG) · Embeddings · Vector Search · LLM Integration
+Pinecone · Redis GEO · Cache-Aside
 
-**Frontend & Tools**
+### 🤖 AI & Generative AI
 
-React · Vite · Tailwind CSS · Docker · Git · GitHub · Maven · Postman · Bruno · k6
+Spring AI · Gemini · RAG · Embeddings · Vector Search · LLM Integration
 
----
+### 🎨 Frontend
 
-## 🚀 Featured Projects
+<p>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+</p>
 
-### 🧠 Code Archeologist
-**AI-Powered GitHub Repository Analysis**
+### 🔧 Tools & Platforms
 
-`Java` `Spring Boot` `Spring AI` `Gemini` `Pinecone` `PostgreSQL`
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,maven,linux,postman" />
+</p>
 
-- Built a RAG pipeline that ingests GitHub repositories, chunks source code, generates 768-dimensional embeddings, and retrieves relevant context through Pinecone vector search.
-- Developed three Gemini-powered capabilities:
-  - Semantic Code Q&A
-  - Repository Architecture Analysis
-  - Cross-file Execution Flow Tracing
-- Implemented 10 backend service classes and REST APIs.
-- Integrated PostgreSQL-backed persistent chat history.
-
-[View Repository →](https://github.com/om-shankhpal/code-archeologist)
-
-### 🚕 RideMesh
-**Distributed Ride Matching & Dispatch Platform**
-
-`Node.js` `Express.js` `PostgreSQL` `Redis GEO` `React` `Docker` `k6`
-
-- Built a three-microservice ride-dispatch platform with a React operations dashboard.
-- Implemented concurrency-safe driver assignment using PostgreSQL transactions, `SELECT FOR UPDATE`, partial unique indexes, and the Transactional Outbox Pattern.
-- Load-tested the platform using k6 with 20 virtual users.
-
-**Performance Benchmarks**
-
-| Operation | Throughput |
-|:---|---:|
-| Location Updates | 179 req/s |
-| Nearby Driver Searches | 184 req/s |
-| Ride Creations | 186 req/s |
-
-**Results:** Zero duplicate active driver assignments, 0% unexpected errors, and 0% timeouts.
-
-### 🔗 Shorty
-**Distributed URL Shortener**
-
-`Java 17` `Spring Boot` `Spring Cloud` `PostgreSQL` `Redis` `Kafka`
-
-- Architected a five-microservice URL shortener using Spring Boot, Eureka, and Spring Cloud Gateway.
-- Implemented Redis cache-aside redirects for efficient URL resolution.
-- Integrated Apache Kafka for asynchronous click analytics.
-- Added stateless JWT authentication and inter-service communication using OpenFeign.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=om-shankhpal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=om-shankhpal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
-
-<br><br>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=om-shankhpal&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-
-</div>
+k6 · Bruno
 
 ---
 
@@ -147,7 +100,7 @@ React · Vite · Tailwind CSS · Docker · Git · GitHub · Maven · Postman · 
 
 <div align="center">
 
-## 🤝 Let's Connect
+### 🤝 Let's Connect
 
 Always curious. Always building. Always learning. ☕
 
