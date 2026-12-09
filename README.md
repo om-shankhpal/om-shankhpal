@@ -10,11 +10,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=0073F7&center=false&vCenter=true&width=550&lines=Java+Backend+Engineer;Spring+Boot+%7C+Microservices+%7C+Kafka;AI+%26+LLM+Application+Development;RAG+%7C+Spring+AI+%7C+Vector+Databases;MERN+Stack+Developer" alt="Typing SVG">
 
-I'm a **Backend Engineer** passionate about building reliable backend systems, scalable REST APIs, and distributed applications.
+*I'm a **Backend Engineer** passionate about building reliable backend systems, scalable REST APIs, and distributed applications.*
 
-My primary interests include **Java, Spring Boot, Microservices, Distributed Systems, and AI Engineering**.
+*My primary interests include **Java, Spring Boot, Microservices, Distributed Systems, and AI Engineering**.*
 
-I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemini, and vector databases.
+*I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemini, and vector databases.*
 
 [LinkedIn](https://www.linkedin.com/in/om-shankhpal-089822320/) · [Email](mailto:omshankhpal298@gmail.com)
 
@@ -39,31 +39,6 @@ I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemin
 | **Tools** | Docker, Git, GitHub, Maven, Linux, Postman, Bruno, k6 |
 
 ---
-
-## 🧠 Areas of Interest
-
-- Backend Engineering & REST API Design
-- Distributed Systems & Microservices
-- High-Concurrency Backend Applications
-- System Design (HLD & LLD)
-- Event-Driven Architecture
-- AI Engineering & LLM Applications
-- Database Engineering & Optimization
-- Data Structures & Algorithms
-
----
-
-## 📚 Currently Learning
-
-- Advanced Spring Boot & Spring AI
-- Apache Kafka & Distributed Systems
-- High-Concurrency Backend Engineering
-- RAG Evaluation & Retrieval Optimization
-- System Design & Scalable Architecture
-- Database Performance & Optimization
-
----
-
 
 <div align="center">
 
