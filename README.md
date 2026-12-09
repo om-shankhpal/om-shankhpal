@@ -26,51 +26,17 @@ I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemin
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,js" />
-</p>
-
-### ⚙️ Backend & Frameworks
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
-</p>
-
-### 🏗️ Microservices & Messaging
-
-<p>
-<img src="https://skillicons.dev/icons?i=kafka" />
-</p>
-
-Spring Cloud · Eureka · API Gateway · OpenFeign · Event-Driven Architecture · Transactional Outbox
-
-### 🗄️ Databases & Caching
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
-</p>
-
-Pinecone · Redis GEO · Cache-Aside
-
-### 🤖 AI & Generative AI
-
-Spring AI · Gemini · RAG · Embeddings · Vector Search · LLM Integration
-
-### 🎨 Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,maven,linux,postman" />
-</p>
-
-k6 · Bruno
+| Category | Technologies |
+|---|---|
+| **Languages** | Java, Python, JavaScript (ES6+), SQL |
+| **Backend & Frameworks** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, Node.js, Express.js |
+| **Microservices** | Spring Cloud, Eureka, API Gateway, OpenFeign |
+| **Distributed Systems** | Apache Kafka, Event-Driven Architecture, Transactional Outbox, Concurrency Control |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Pinecone |
+| **Caching** | Redis, Redis GEO, Cache-Aside |
+| **AI & GenAI** | Spring AI, Gemini, RAG, Embeddings, Vector Search, LLM Integration |
+| **Frontend** | React.js, Vite, Tailwind CSS |
+| **Tools** | Docker, Git, GitHub, Maven, Linux, Postman, Bruno, k6 |
 
 ---
 
