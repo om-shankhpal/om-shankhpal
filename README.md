@@ -16,7 +16,7 @@ My primary interests include **Java, Spring Boot, Microservices, Distributed Sys
 
 I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemini, and vector databases.
 
-[LinkedIn](https://www.linkedin.com/in/om-shankhpal-089822320/) · [GitHub](https://github.com/om-shankhpal) · [Email](mailto:omshankhpal298@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/om-shankhpal-089822320/) · [Email](mailto:omshankhpal298@gmail.com)
 
 </td>
 </tr>
@@ -64,12 +64,13 @@ I also explore RAG pipelines and LLM-powered applications using Spring AI, Gemin
 
 ---
 
+
 <div align="center">
 
-### 🤝 Let's Connect
+### 🌱 A Little About Growth
 
-Always curious. Always building. Always learning. ☕
+*"Great things are built by those who refuse to stand still."*
 
-[LinkedIn](https://www.linkedin.com/in/om-shankhpal-089822320/) · [GitHub](https://github.com/om-shankhpal) · [Email](mailto:omshankhpal298@gmail.com)
+**Always learning. Always building. Always evolving.** ☕
 
 </div>
