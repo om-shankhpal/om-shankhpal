@@ -1,26 +1,37 @@
-# Hi, I'm Om Shankhpal 👋
+\<!-- HERO SECTION -->
 
-\<table>
-\<tr>
-\<td width="65%" valign="center">
+\<div align="center">
 
-### Backend Engineer | Java & Spring Boot | Distributed Systems
+# OM SHANKHPAL
 
-I'm a **Backend Engineer** and final-year Computer Science and Engineering student passionate about building reliable backend systems, scalable microservices, and distributed applications.
+### Java Backend Engineer · Distributed Systems · AI Engineering
 
-My primary focus is on **Java, Spring Boot, Microservices, PostgreSQL, Redis, and Apache Kafka**. I enjoy working on concurrency-safe transactions, event-driven architectures, backend performance, and system design.
+Building scalable backend systems and intelligent applications.
 
-I'm also exploring **AI-powered backend applications** using Spring AI, Gemini, RAG pipelines, embeddings, and vector databases.
 
-- 🔭 Currently building AI-powered and distributed backend applications.
-- 🌱 Learning advanced Spring Boot, Kafka, System Design, and AI Engineering.
-- 💡 Interested in backend architecture, concurrency, and scalable systems.
-- 🎓 B.Tech. Computer Science & Engineering — Expected 2027.
+\
+
+
+\</div>
+
+\<table> \<tr> \<td width="62%" valign="middle">
+
+### 👨‍💻 About Me
+
+Hey! I'm Om, a final-year Computer Science and Engineering student passionate about backend engineering.
+
+- ☕ Building with **Java & Spring Boot**
+- ⚙️ Exploring **Microservices & Distributed Systems**
+- 📨 Working with **Kafka, Redis & PostgreSQL**
+- 🤖 Developing **RAG & LLM-powered applications**
+- 🧩 Solving DSA problems and exploring system design
+
+My goal is to engineer reliable, scalable systems that solve real-world problems.
 
 \</td>
-\<td width="35%" align="center" valign="center">
+\<td width="38%" align="center" valign="middle">
 
-\<img src="coffee_sip_transparent.gif" width="280" alt="Om enjoying a cup of coffee">
+\<img src="./coffee_sip_transparent.gif" width="280" alt="Coffee time">
 
 \</td>
 \</tr>
@@ -28,119 +39,131 @@ I'm also exploring **AI-powered backend applications** using Spring AI, Gemini, 
 
 ---
 
-## 🛠️ Technical Skills
+### ⚡ Tech Arsenal
 
-| Category                 | Technologies                                                                                      |
-| ------------------------ | ------------------------------------------------------------------------------------------------- |
-| **Languages**            | Java, Python, JavaScript (ES6+), SQL                                                              |
-| **Backend & Frameworks** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, Node.js, Express.js         |
-| **Microservices**        | Spring Cloud, API Gateway, Eureka, OpenFeign                                                      |
-| **Distributed Systems**  | Microservices, Event-Driven Architecture, Apache Kafka, Transactional Outbox, Concurrency Control |
-| **Databases**            | PostgreSQL, MySQL, MongoDB, Redis, Pinecone                                                       |
-| **Caching**              | Redis, Cache-Aside, Redis GEO                                                                     |
-| **AI & GenAI**           | Spring AI, Gemini, RAG, Embeddings, Vector Search, LLM Integration                                |
-| **Frontend**             | React.js, Vite, Tailwind CSS                                                                      |
-| **Tools**                | Docker, Git, GitHub, Maven, Postman, Bruno, k6                                                    |
-| **Core CS**              | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks                     |
+**Languages**
+
+
+
+\
+
+
+**Backend & Distributed Systems**
+
+
+
+
+\
+
+
+**Databases & AI**
+
+
+
+
+\
+
+
+**Frontend & Tools**
+
+
+
+\
+
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
-### 1. Code Archeologist — AI-Powered GitHub Repository Analysis
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**Java · Spring Boot · Spring AI · Gemini · Pinecone · PostgreSQL**
+#### 🧠 Code Archeologist
 
-[GitHub Repository](https://github.com/om-shankhpal/code-archeologist)
+**AI-Powered Repository Analysis**
 
-- Built a RAG pipeline that ingests GitHub repositories, chunks source code, generates 768-dimensional embeddings, and retrieves relevant context through Pinecone vector search.
-- Developed three Gemini-powered capabilities:
-  - Semantic Code Q&A
-  - Repository Architecture Analysis
-  - Cross-file Execution Flow Tracing
-- Implemented 10 backend service classes and REST APIs.
-- Integrated PostgreSQL-backed persistent chat history.
+Java · Spring Boot · Spring AI · Gemini · Pinecone
 
-### 2. RideMesh — Distributed Ride Matching & Dispatch Platform
+- RAG pipeline for GitHub repositories.
+- 768-dimensional code embeddings.
+- Semantic code Q&A.
+- Architecture analysis.
+- Cross-file execution-flow tracing.
+- Persistent chat history with PostgreSQL.
 
-**Node.js · Express.js · PostgreSQL · Redis GEO · React · Docker · k6**
+[View Repository](https://github.com/om-shankhpal/code-archeologist)
 
-- Built a three-microservice ride-dispatch platform with a React-based operations dashboard.
-- Implemented concurrency-safe driver assignment using PostgreSQL transactions, `SELECT FOR UPDATE`, partial unique indexes, and the Transactional Outbox Pattern.
-- Performance benchmarked using k6 with 20 virtual users:
-  - **179 req/s** — Location Updates
-  - **184 req/s** — Nearby Driver Searches
-  - **186 req/s** — Ride Creations
-- Achieved **0% unexpected errors/timeouts** and **zero duplicate active driver assignments** during benchmarking.
+\</td>
+\<td width="50%" valign="top">
 
-### 3. Shorty — Distributed URL Shortener
+#### 🚕 RideMesh
+
+**Distributed Ride Matching Platform**
+
+Node.js · PostgreSQL · Redis GEO · React · Docker · k6
+
+- Three-microservice architecture.
+- Concurrency-safe driver assignment.
+- PostgreSQL transactions and row locking.
+- Transactional Outbox Pattern.
+- Performance tested with 20 virtual users.
+
+**179–186 operations/sec**
+
+Zero duplicate active driver assignments.
+
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2">
+
+#### 🔗 Shorty — Distributed URL Shortener
 
 **Java 17 · Spring Boot · Spring Cloud · PostgreSQL · Redis · Kafka**
 
-- Architected a five-microservice URL shortener using Spring Boot, Eureka, and Spring Cloud Gateway.
-- Implemented Redis cache-aside redirects for efficient URL resolution.
-- Integrated Apache Kafka for asynchronous click analytics.
-- Added stateless JWT authentication and inter-service communication using OpenFeign.
+- Five-microservice architecture using Eureka and API Gateway.
+- Redis cache-aside URL redirects.
+- Kafka-based asynchronous click analytics.
+- JWT authentication and OpenFeign communication.
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📊 GitHub Statistics
+### 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=om-shankhpal&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=om-shankhpal\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=om-shankhpal&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=om-shankhpal\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+\<div align="center">
 
----
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=om-shankhpal&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=om-shankhpal\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=om-shankhpal&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=om-shankhpal\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-## 🧠 Areas of Interest
+\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=om-shankhpal&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=om-shankhpal\&theme=tokyonight\&hide_border=true)" />
 
-- Backend Engineering & REST API Design
-- Distributed Systems & Microservices
-- High-Concurrency Backend Applications
-- System Design (HLD & LLD)
-- Event-Driven Architecture & Apache Kafka
-- AI Engineering, RAG & LLM Applications
-- Database Engineering & Optimization
-- Data Structures & Algorithms
+\</div>
 
 ---
 
-## 📚 Currently Learning
+### 🏆 Achievements
 
-- Advanced Spring Boot & Spring AI
-- Apache Kafka & Distributed Systems
-- High-Concurrency Backend Engineering
-- RAG Evaluation & Retrieval Optimization
-- System Design & Scalable Architecture
-- Database Performance & Optimization
-
----
-
-## 🏆 Achievements & Certifications
-
-- Solved **150+ problems on LeetCode**.
+- Solved **150+ LeetCode problems**.
 - HackerRank Problem Solving (Basic).
 - HackerRank SQL (Basic).
+- B.Tech. Computer Science & Engineering — Expected 2027.
+- CGPA: **8.05 / 10**.
 
 ---
 
-## 🎓 Education
+\<div align="center">
 
-**B.Tech. — Computer Science and Engineering**
+### 🤝 Let's Build Something Together
 
-SSVPS's BSD College of Engineering, Dhule
+*Always curious. Always building. Always learning.*
 
-Expected Graduation: 2027
+[LinkedIn](https://www.linkedin.com/in/om-shankhpal-089822320/) · [GitHub](https://github.com/om-shankhpal) · [Email](mailto\:omshankhpal298@gmail.com)
 
-CGPA: **8.05 / 10**
+\<img src="[https://komarev.com/ghpvc/?username=om-shankhpal&style=flat-square&color=blueviolet](https://komarev.com/ghpvc/?username=om-shankhpal\&style=flat-square\&color=blueviolet)" alt="Profile views" />
 
----
-
-## 🤝 Let's Connect
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/om-shankhpal-089822320/](https://www.linkedin.com/in/om-shankhpal-089822320/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:omshankhpal298\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/om-shankhpal](https://github.com/om-shankhpal)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
-
----
-
-\<p align="center">   \<i>"Building reliable systems, one commit at a time."\</i> ☕ \</p>
+\</div>
